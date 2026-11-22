@@ -9,13 +9,13 @@ export default function Hero() {
       <div className="grid items-center gap-8 md:grid-cols-[1.4fr_1fr]">
         <div>
           <h1 id="title" className="text-[clamp(1.7rem,5.2vw,2.9rem)] font-extrabold leading-[1.1] tracking-tight">
-            IDEA SHOWCASE PARTICIPATION <span className="text-ggreen">ACKNOWLEDGED!</span>
+            PROJECT DEMONSTRATION SHOWCASE PARTICIPATION <span className="text-ggreen">ACKNOWLEDGED!</span>
           </h1>
           <p className="mt-5 max-w-[62ch] text-[clamp(1rem,2.4vw,1.12rem)] leading-relaxed text-[#3c4043]">
-            This is to officially acknowledge that the certificate holder has successfully showcased their innovative idea/project during <strong className="text-ink">INNOVATE 2026</strong>, organized by Google Developer Groups on Campus, BIET, on <strong className="text-ink">24 November 2026</strong> at <strong className="text-ink">BIET Auditorium</strong>.
+            This is to officially acknowledge that the certificate holder has successfully participated in the Project Demonstration Showcase by presenting and demonstrating their project during <strong className="text-ink">INNOVATE 2026</strong>, organized by Google Developer Groups on Campus, BIET, on <strong className="text-ink">24 November 2026</strong> at <strong className="text-ink">BIET Auditorium</strong>.
           </p>
           <p className="mt-5 max-w-[62ch] border-l-4 border-gyellow pl-4 leading-relaxed text-mute">
-            Your participation in the Idea Showcase reflects your creativity, innovative thinking and enthusiasm for transforming ideas into practical solutions. We appreciate your contribution and participation in making INNOVATE 2026 a platform for innovation and collaboration.
+            Your participation in the Project Demonstration Showcase reflects your technical skills, creativity, problem-solving abilities and enthusiasm for developing innovative solutions. We appreciate your contribution and participation in making INNOVATE 2026 a platform for technology, innovation and collaboration.
           </p>
           <p className="mt-6 inline-block rounded-full bg-[#fff4cc] px-4 py-1.5 text-sm font-bold">Ideas Today... Impact Tomorrow...</p>
         </div>

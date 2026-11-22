@@ -5,9 +5,9 @@ export default function Showcase() {
   return (
     <section aria-labelledby="showcase" className="mt-5 grid items-center gap-7 rounded-3xl bg-[#eaf1fe] p-7 sm:p-10 md:grid-cols-[1fr_1.1fr]">
       <div>
-        <h2 id="showcase" className="text-2xl font-extrabold tracking-tight sm:text-[1.7rem]">THE IDEA SHOWCASE</h2>
+        <h2 id="showcase" className="text-2xl font-extrabold tracking-tight sm:text-[1.7rem]">THE PROJECT DEMONSTRATION SHOWCASE</h2>
         <p className="mt-3 max-w-[46ch] leading-relaxed text-[#3c4043]">
-          A platform for students to present innovative ideas, demonstrate working prototypes and share their technological solutions.
+          The Project Demonstration Showcase provided a platform for students to present their projects, demonstrate working prototypes and share their technological solutions with fellow participants and the invited guest.
         </p>
         <ul className="mt-5 flex flex-wrap gap-2">
           {showcasePillars.map((p) => (

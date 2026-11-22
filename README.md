@@ -1,4 +1,4 @@
-# INNOVATE 2026 – Idea Showcase Acknowledgement
+# INNOVATE 2026 – Project Demonstration Showcase Acknowledgement
 
 Independent React + TypeScript + Vite + Tailwind CSS v4 project. No backend, no database.
 
@@ -15,7 +15,7 @@ Commit the generated `package-lock.json` too (it makes Vercel installs reproduci
 
 ## GitHub
 ```bash
-git init && git add . && git commit -m "Idea Showcase acknowledgement page"
+git init && git add . && git commit -m "Project Demonstration Showcase acknowledgement page"
 git branch -M main
 git remote add origin https://github.com/<you>/<new-repo>.git
 git push -u origin main
