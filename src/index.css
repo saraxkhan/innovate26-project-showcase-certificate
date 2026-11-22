@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gblue: #4285f4;
+  --color-gred: #db4437;
+  --color-gyellow: #f4b400;
+  --color-ggreen: #0f9d58;
+  --color-ink: #202124;
+  --color-mute: #5f6368;
+  --color-line: #e3e8ef;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+  margin: 0;
+  color: var(--color-ink);
+  background-color: #f7f9fc;
+  background-image:
+    linear-gradient(var(--color-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--color-line) 1px, transparent 1px);
+  background-size: 32px 32px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tile::after {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  background:
+    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.28) 0 1px, transparent 1px 28px),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.28) 0 1px, transparent 1px 28px);
+}
+
+.ray {
+  stroke-dasharray: 24;
+  stroke-dashoffset: 24;
+  animation: draw 0.7s ease-out forwards;
+}
+.ray:nth-of-type(2) { animation-delay: 0.1s; }
+.ray:nth-of-type(3) { animation-delay: 0.2s; }
+.ray:nth-of-type(4) { animation-delay: 0.3s; }
+.ray:nth-of-type(5) { animation-delay: 0.4s; }
+.glow { animation: glow 0.9s ease-out both; }
+.pop { animation: pop 0.7s 0.5s cubic-bezier(0.2, 1.4, 0.4, 1) both; }
+
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@keyframes glow { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: scale(1); } }
+@keyframes pop { from { opacity: 0; transform: scale(0.4); } to { opacity: 1; transform: scale(1); } }
+
+:focus-visible { outline: 3px solid var(--color-gblue); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ray, .glow, .pop { animation: none; stroke-dashoffset: 0; }
+}
